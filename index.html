@@ -3,49 +3,185 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f0f1f8" />
-    <meta name="description" content="Golla Hareesh — Software Engineer" />
-    <title>Golla Hareesh | Software Engineer</title>
+    <meta name="theme-color" content="#f5f6f8" />
+    <meta name="description" content="Golla Hareesh — Software Engineer working on AI agents, workflow automation, and backend applications." />
+    <title>Golla Hareesh — Software Engineer</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-      <span class="theme-icon" aria-hidden="true"></span>
-      <span class="theme-label">Dark mode</span>
-    </button>
+    <div class="ambient-shape ambient-shape-one" aria-hidden="true"></div>
+    <div class="ambient-shape ambient-shape-two" aria-hidden="true"></div>
 
-    <main class="profile-card" aria-labelledby="profile-name">
-      <aside class="profile-sidebar">
-        <div class="photo-frame">
-          <img class="profile-photo" src="profile_photo.jpeg" alt="Portrait of Golla Hareesh" />
+    <main id="top" class="page-main">
+      <article class="portfolio-card" aria-labelledby="profile-name">
+        <div class="card-toolbar">
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <span class="theme-icon" aria-hidden="true"></span>
+            <span class="theme-label">Dark mode</span>
+          </button>
         </div>
-        <nav class="social-links" aria-label="Social and contact links">
-          <a class="social-link" href="https://github.com/Hareesh781" target="_blank" rel="noopener noreferrer" aria-label="Golla Hareesh on GitHub">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.4-5.5-6.1 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.8-5.5 6.1.4.4.8 1 .8 2v3.1c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z" /></svg>
-          </a>
-          <a class="social-link" href="https://www.linkedin.com/in/golla-hareesh/" target="_blank" rel="noopener noreferrer" aria-label="Golla Hareesh on LinkedIn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6ZM8 18H5V9h3v9ZM6.5 7.8a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4ZM19 18h-3v-4.4c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V18h-3V9h2.9v1.2h.1a3.2 3.2 0 0 1 2.8-1.5c3 0 3.6 2 3.6 4.5V18Z" /></svg>
-          </a>
-          <a class="social-link" href="mailto:hariyadav28221@gmail.com" aria-label="Email Golla Hareesh">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm-.4 4.3-7 4.7a1 1 0 0 1-1.2 0l-7-4.7a1 1 0 0 1 1.2-1.6l6.4 4.3 6.4-4.3a1 1 0 0 1 1.2 1.6Z" /></svg>
-          </a>
-        </nav>
-      </aside>
+        <section class="profile-intro" aria-label="Profile">
+          <div class="avatar-wrap">
+            <div class="avatar-fallback" aria-hidden="true">GH</div>
+            <img class="profile-photo" src="profile_photo.jpeg" alt="Portrait of Golla Hareesh" />
+          </div>
 
-      <section class="profile-content">
-        <h1 id="profile-name">Golla Hareesh</h1>
-        <p class="role">Software Engineer</p>
-        <p class="introduction">Software Engineer experienced in building web applications, AI agents, workflow automations and enterprise SaaS integrations.</p>
-        <section class="skills-section" aria-labelledby="skills-title">
-          <h2 id="skills-title"><span class="code-icon" aria-hidden="true">&lt;/&gt;</span> Technical Skills</h2>
-          <ul class="skills" aria-label="Technical skills">
-            <li>Python</li>
-            <li>JavaScript</li>
-            <li>AI Agents</li>
-          </ul>
+          <div class="profile-copy">
+            <h1 id="profile-name">Golla Hareesh</h1>
+            <p class="role">Software Engineer</p>
+            <p class="introduction">I’m passionate about building agentic AI solutions, automations, and practical software that solves real-world problems.</p>
+            <nav class="social-links" aria-label="Contact and social links">
+              <a class="social-link" href="https://github.com/Hareesh781" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.4-5.5-6.1 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.8-5.5 6.1.4.4.8 1 .8 2v3.1c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z" /></svg>
+                <span>GitHub</span>
+                <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 6 10M11 9v4H3V5h4" /></svg>
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/golla-hareesh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6ZM8 18H5V9h3v9ZM6.5 7.8a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4ZM19 18h-3v-4.4c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V18h-3V9h2.9v1.2h.1a3.2 3.2 0 0 1 2.8-1.5c3 0 3.6 2 3.6 4.5V18Z" /></svg>
+                <span>LinkedIn</span>
+                <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 6 10M11 9v4H3V5h4" /></svg>
+              </a>
+              <a class="social-link" href="mailto:hariyadav28221@gmail.com" aria-label="Email Golla Hareesh">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm-.4 4.3-7 4.7a1 1 0 0 1-1.2 0l-7-4.7a1 1 0 0 1 1.2-1.6l6.4 4.3 6.4-4.3a1 1 0 0 1 1.2 1.6Z" /></svg>
+                <span>Email</span>
+                <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 6 10M11 9v4H3V5h4" /></svg>
+              </a>
+            </nav>
+          </div>
         </section>
-      </section>
+
+        <div class="card-divider"></div>
+
+        <nav class="section-tabs" role="tablist" aria-label="Profile sections">
+          <button class="section-tab is-active" id="tab-about" type="button" role="tab" aria-selected="true" aria-controls="panel-about" tabindex="0" data-tab="about">About</button>
+          <button class="section-tab" id="tab-experience" type="button" role="tab" aria-selected="false" aria-controls="panel-experience" tabindex="-1" data-tab="experience">Experience</button>
+          <button class="section-tab" id="tab-projects" type="button" role="tab" aria-selected="false" aria-controls="panel-projects" tabindex="-1" data-tab="projects">Projects</button>
+          <button class="section-tab" id="tab-education" type="button" role="tab" aria-selected="false" aria-controls="panel-education" tabindex="-1" data-tab="education">Education</button>
+        </nav>
+
+        <section class="tab-panel is-active" id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" data-panel="about">
+          <div class="about-copy">
+            <p>Software Engineer with experience building AI agents, workflow automations, enterprise SaaS integrations, and backend applications. At DevRev, I’ve worked on employee support agents, production connectors, and agent evaluation. At MountBlue, I built React applications with Redux and Ant Design and designed the APIs behind them.</p>
+          </div>
+
+          <div class="panel-heading">
+            <div>
+              <h2>Technical Skills</h2>
+            </div>
+            <span class="heading-code" aria-hidden="true">&lt;/&gt;</span>
+          </div>
+          <div class="skill-groups" aria-label="Technical skills">
+            <section class="skill-group"><h3>Languages</h3><ul class="skill-list"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li></ul></section>
+            <section class="skill-group"><h3>Frontend</h3><ul class="skill-list"><li>React</li><li>Redux</li><li>React Router</li><li>React Hooks</li><li>Ant Design</li><li>Tailwind CSS</li><li>HTML5</li><li>CSS3</li></ul></section>
+            <section class="skill-group"><h3>Backend &amp; APIs</h3><ul class="skill-list"><li>Node.js</li><li>Express.js</li><li>FastAPI</li><li>REST APIs</li><li>GraphQL</li><li>Webhooks</li><li>Middleware</li><li>Axios</li></ul></section>
+            <section class="skill-group"><h3>AI &amp; Agents</h3><ul class="skill-list"><li>LLM Agents</li><li>Agentic Workflows</li><li>Agent Orchestration</li><li>Multi-Agent Orchestration</li><li>Workflow Automation</li><li>Tool Calling</li><li>Human-in-the-Loop</li><li>Guardrails</li><li>MCP</li><li>RAG</li><li>Document Chunking</li><li>Embeddings</li><li>Vector Databases</li><li>Hybrid Retrieval</li><li>BM25</li><li>Query Rewriting</li><li>LangChain</li><li>LangGraph</li><li>Hugging Face</li><li>Gemini</li><li>DevRev Computer</li></ul></section>
+            <section class="skill-group"><h3>Agent Evaluation</h3><ul class="skill-list"><li>LLM Evaluation</li><li>Deterministic Evaluation</li><li>Golden Datasets</li><li>Multi-Turn Persona Testing</li><li>LLM-as-a-Judge</li><li>Outcome Validation</li></ul></section>
+            <section class="skill-group"><h3>Integrations &amp; Automation</h3><ul class="skill-list"><li>AirSync SDK</li><li>Microsoft Graph</li><li>Okta</li><li>Slack</li><li>OAuth 2.0</li><li>API Tokens</li><li>JWT</li><li>RBAC</li><li>Identity Resolution</li><li>Session Management</li><li>Streamed Responses</li><li>Initial &amp; Incremental Sync</li><li>Cursor Pagination</li><li>Data Mapping</li><li>Retries</li><li>API Rate Limiting</li></ul></section>
+            <section class="skill-group"><h3>Data &amp; Cloud</h3><ul class="skill-list"><li>MySQL</li><li>SQL Server</li><li>Sequelize</li><li>ChromaDB</li><li>AWS</li><li>Microsoft Azure</li></ul></section>
+            <section class="skill-group"><h3>Testing &amp; Tools</h3><ul class="skill-list"><li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>Jest</li><li>Postman</li><li>Vite</li><li>Joi</li><li>bcrypt</li><li>Claude Code</li><li>Cursor</li><li>Codex</li></ul></section>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="0" data-panel="experience" hidden>
+          <div class="panel-heading">
+            <div>
+              <h2>Experience</h2>
+            </div>
+          </div>
+          <div class="experience-list">
+            <article class="timeline-entry">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <div class="timeline-copy">
+                <div class="entry-title-row"><h3>Software Engineer — AI Agents, Automations &amp; Integrations</h3></div>
+                <p class="entry-company">DevRev <span>· Bengaluru, India</span></p>
+                <p class="entry-meta">Nov 2025 — Nov 2026</p>
+                <ul class="experience-points">
+                  <li>Built Employee Self-Service (ESS), an agentic AI solution that automates IT and HR tickets with eligibility checks, request validation, approval handling, and end-to-end workflow automation.</li>
+                  <li>Developed 15+ enterprise SaaS connectors to sync data between source and target systems, including Okta and Microsoft Entra ID, plus 3+ surface integrations for Slack, Microsoft Teams, and email.</li>
+                  <li>Designed and developed an agent evaluation framework covering 147 scenarios across 15+ use cases. A single command runs deterministic evaluations and LLM-as-a-Judge checks, records results and traces, and performs regression checks—replacing manual scenario-by-scenario evaluation.</li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-entry">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <div class="timeline-copy">
+                <div class="entry-title-row"><h3>Software Engineer · Full-Stack Development</h3></div>
+                <p class="entry-company">MountBlue Technologies <span>· Bengaluru, India</span></p>
+                <p class="entry-meta">Jul 2025 — Nov 2025</p>
+                <ul class="experience-points">
+                  <li>Built full-stack applications with React, Redux, and Ant Design, creating responsive interfaces and reusable components.</li>
+                  <li>Designed and developed REST API endpoints with Node.js and Express.js, backed by MySQL and Sequelize.</li>
+                  <li>Implemented authentication, validation, rate limiting, and consistent error handling across backend services.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="0" data-panel="projects" hidden>
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">AI systems · integrations · full stack</p>
+              <h2>Projects</h2>
+            </div>
+          </div>
+          <div class="project-list">
+            <article class="project-card">
+              <div class="project-summary">
+                <h3>Employee Self-Service</h3>
+                <div class="project-tags"><span>TypeScript</span><span>Python</span><span>LLM Agents</span><span>Integrations</span></div>
+              </div>
+              <ul class="project-points">
+                <li>Automates IT and HR tickets with eligibility checks, request validation, approvals, and workflow actions across 15+ use cases.</li>
+                <li>Connects employees to support through Slack, Microsoft Teams, and email.</li>
+                <li>Built as an agentic AI service with workflow automation and enterprise integrations.</li>
+              </ul>
+            </article>
+            <article class="project-card">
+              <div class="project-summary">
+                <h3>RAG Application</h3>
+                <div class="project-tags"><span>Python</span><span>FastAPI</span><span>React</span><span>LangChain</span><span>Hugging Face</span><span>ChromaDB</span><span>BM25</span><span>Gemini</span></div>
+              </div>
+              <ul class="project-points">
+                <li>Built a PDF-based RAG application with a React frontend and FastAPI backend for document uploads, management, and question answering.</li>
+                <li>Created an ingestion pipeline to extract PDF text, split it into overlapping chunks, generate Hugging Face embeddings, and store them in ChromaDB.</li>
+                <li>Combined vector and BM25 retrieval, with Gemini responses grounded in retrieved document context.</li>
+              </ul>
+              <a class="project-link" href="https://github.com/Hareesh781?tab=repositories" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="project-card">
+              <div class="project-summary">
+                <h3>ProofMint</h3>
+                <div class="project-tags"><span>React</span><span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>Sequelize</span><span>JWT</span></div>
+              </div>
+              <ul class="project-points">
+                <li>Built a certificate issuance and verification platform with certificate creation and issuer assignment, without requiring a registration number.</li>
+                <li>Implemented REST APIs and database models for recipient details, certificate metadata, and status tracking.</li>
+                <li>Added QR-based public verification and Aadhaar authentication for certificate workflows.</li>
+              </ul>
+              <a class="project-link" href="https://github.com/Hareesh781?tab=repositories" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+          <a class="projects-link" href="https://github.com/Hareesh781?tab=repositories" target="_blank" rel="noopener noreferrer"><strong>15+ projects</strong><span>Browse repositories on GitHub</span><span class="project-arrow" aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="tab-panel" id="panel-education" role="tabpanel" aria-labelledby="tab-education" tabindex="0" data-panel="education" hidden>
+          <div class="panel-heading"><h2>Education</h2></div>
+          <div class="education-list">
+            <article class="education-entry">
+              <h3>Sri Venkateshwara Engineering College · Tirupati</h3>
+              <p>Bachelor of Technology · Information Technology</p>
+              <p class="entry-meta">Dec 2021 — Apr 2025 <span>· 75%</span></p>
+            </article>
+            <article class="education-entry">
+              <h3>Suvarna Bharathi Junior College</h3>
+              <p>Intermediate · MPC</p>
+              <p class="entry-meta">Jun 2019 — Apr 2021 <span>· 91.6%</span></p>
+            </article>
+          </div>
+        </section>
+      </article>
     </main>
   </body>
 </html>
